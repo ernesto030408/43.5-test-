@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product - 43.5</title>
+    <link rel="stylesheet" href="style-p.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+    <!-- Header Navigation -->
+    <header class="product-header">
+        <button class="back-btn" aria-label="Go back">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+        <button class="favorite-btn" aria-label="Add to favorites">
+            <svg class="heart-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" 
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+    </header>
+
+    <!-- Product Image Section -->
+    <section class="product-image-section">
+        <div class="image-container">
+            <img class="product-img" src="assets/pngwing.com (4).png" alt="Classic Hamburger" >
+        </div>
+        <!-- Image indicators -->
+        <div class="image-indicators">
+            <span class="indicator active"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+        </div>
+    </section>
+
+    <!-- Product Details -->
+    <section class="product-details">
+        <!-- Rating & Category -->
+        <div class="product-meta">
+            <div class="rating">
+                <div class="stars">
+                    <svg class="star filled" width="16" height="16" viewBox="0 0 24 24">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/>
+                    </svg>
+                    <svg class="star filled" width="16" height="16" viewBox="0 0 24 24">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/>
+                    </svg>
+                    <svg class="star filled" width="16" height="16" viewBox="0 0 24 24">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/>
+                    </svg>
+                    <svg class="star filled" width="16" height="16" viewBox="0 0 24 24">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/>
+                    </svg>
+                    <svg class="star filled" width="16" height="16" viewBox="0 0 24 24">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <span class="rating-count">4.8 (120 reviews)</span>
+            </div>
+            <span class="category-badge">Burger</span>
+        </div>
+
+        <!-- Product Title -->
+        <h1 class="product-title">Classic Hamburger</h1>
+
+        <!-- Description -->
+        <p class="product-description">
+            A perfectly grilled beef patty with fresh lettuce, ripe tomatoes, crispy onions, and our signature sauce on a toasted brioche bun. A timeless favorite that never disappoints.
+        </p>
+
+        <!-- Size Selection -->
+        <div class="size-selection">
+            <h3 class="section-label">Size</h3>
+            <div class="size-options">
+                <button class="size-btn" data-size="small">
+                    <span class="size-label">S</span>
+                    <span class="size-price">$4.99</span>
+                </button>
+                <button class="size-btn active" data-size="medium">
+                    <span class="size-label">M</span>
+                    <span class="size-price">$5.99</span>
+                </button>
+                <button class="size-btn" data-size="large">
+                    <span class="size-label">L</span>
+                    <span class="size-price">$6.99</span>
+                </button>
+            </div>
+        </div>
+
+
+        <!-- Quantity Selector -->
+        <div class="quantity-section">
+            <h3 class="section-label">Quantity</h3>
+            <div class="quantity-selector">
+                <button class="qty-btn minus" aria-label="Decrease quantity">
+                    <svg width="20" height="20" viewBox="0 0 24 24">
+                        <path d="M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <span class="qty-display">1</span>
+                <button class="qty-btn plus" aria-label="Increase quantity">
+                    <svg width="20" height="20" viewBox="0 0 24 24">
+                        <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fixed Bottom CTA -->
+    <div class="bottom-cta">
+        <div class="price-section">
+            <span class="price-label">Total</span>
+            <span class="total-price">$5.99</span>
+        </div>
+        <button class="add-to-cart-btn">
+            <img src="assets/cart-2-svgrepo-com.svg" alt="">
+            <span>Add to Cart</span>
+        </button>
+    </div>
+
+    <script src="script-product.js"></script>
+</body>
+
+</html>
